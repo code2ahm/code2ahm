@@ -6,22 +6,21 @@
 
 [![Portfolio](./assets/buttons/portfolio.svg)](https://devahmar.vercel.app/) &nbsp; [![Repositories](./assets/buttons/repos.svg)](https://github.com/code2ahm?tab=repositories)
 
-[X / @ahm4sure](https://x.com/ahm4sure) &nbsp; · &nbsp; [Instagram](https://instagram.com/failed.ahm) &nbsp; · &nbsp; [More links](https://linktr.ee/ahm.fr)
+[![X / @ahm4sure](./assets/buttons/x.svg)](https://x.com/ahm4sure) &nbsp; [![Instagram](./assets/buttons/instagram.svg)](https://instagram.com/failed.ahm) &nbsp; [![More links](./assets/buttons/links.svg)](https://linktr.ee/ahm.fr)
 
 </div>
 
 ## 01 / About
 
-```ts
-const ahm = {
-  location: "Kashmir",
-  role: "Full-stack developer",
-  interests: ["system design", "distributed systems", "open source"],
-  approach: "build, break, learn, repeat",
-};
-```
+<img src="./assets/about.svg" width="100%" alt="Ahmar Yaseen, full-stack developer from Kashmir. Interested in interfaces, APIs, data and system design.">
 
-I like working across the stack: designing the interface, building the backend, and figuring out what happens when everything has to work together. Right now I'm exploring systems and distributed architecture.
+I'm Ahmar, a developer from Kashmir. Most of what I build starts with a problem I run into myself, whether it's tracking my habits, auditing a website or automating a repetitive task.
+
+I like being involved in the whole build: getting the interface right, deciding how the API behaves, and working out how data moves through it. I especially enjoy the part where something breaks and I get to understand why.
+
+**Currently exploring:** system design, distributed architecture and how software behaves at scale.
+
+[![Portfolio](./assets/buttons/portfolio.svg)](https://devahmar.vercel.app/) &nbsp; [![Get in touch](./assets/buttons/contact.svg)](https://devahmar.vercel.app/contact)
 
 ## 02 / Selected work
 
@@ -69,7 +68,7 @@ Three projects I enjoyed building, from personal productivity to developer tooli
 
 <div align="right">
 
-[More projects ↗](https://devahmar.vercel.app/work) &nbsp; · &nbsp; [All repositories ↗](https://github.com/code2ahm?tab=repositories)
+[![More projects](./assets/buttons/work.svg)](https://devahmar.vercel.app/work) &nbsp; [![All repositories](./assets/buttons/repos.svg)](https://github.com/code2ahm?tab=repositories)
 
 </div>
 
@@ -105,7 +104,7 @@ Three projects I enjoyed building, from personal productivity to developer tooli
 
 My repositories are where I keep experiments, personal projects and things I’ve built for others. See my public source and contribution history below.
 
-[Browse source ↗](https://github.com/code2ahm?tab=repositories) &nbsp; · &nbsp; [Original portfolio ↗](https://devahm.xyz) &nbsp; · &nbsp; [Get in touch ↗](https://devahmar.vercel.app/contact)
+[![Browse source](./assets/buttons/repos.svg)](https://github.com/code2ahm?tab=repositories) &nbsp; [![Original portfolio](./assets/buttons/original.svg)](https://devahm.xyz) &nbsp; [![Get in touch](./assets/buttons/contact.svg)](https://devahmar.vercel.app/contact)
 
 <div align="center">
 
