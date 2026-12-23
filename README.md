@@ -20,7 +20,7 @@ I like being involved in the whole build: getting the interface right, deciding 
 
 **Currently exploring:** system design, distributed architecture and how software behaves at scale.
 
-[![Portfolio](./assets/buttons/portfolio.svg)](https://devahmar.vercel.app/) &nbsp; [![Get in touch](./assets/buttons/contact.svg)](https://devahmar.vercel.app/contact)
+[![Read my story](./assets/buttons/story.svg)](https://devahmar.vercel.app/story) &nbsp; [![Get in touch](./assets/buttons/contact.svg)](https://devahmar.vercel.app/contact)
 
 ## 02 / Selected work
 
