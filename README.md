@@ -4,7 +4,9 @@
 
 **I build interfaces, APIs, bots and tools that solve problems I actually run into.**
 
-[**Portfolio ↗**](https://devahmar.vercel.app/) &nbsp; · &nbsp; [Work](https://devahmar.vercel.app/work) &nbsp; · &nbsp; [X / @ahm4sure](https://x.com/ahm4sure) &nbsp; · &nbsp; [Instagram](https://instagram.com/failed.ahm) &nbsp; · &nbsp; [More links](https://linktr.ee/ahm.fr)
+[![Portfolio](./assets/buttons/portfolio.svg)](https://devahmar.vercel.app/) &nbsp; [![Repositories](./assets/buttons/repos.svg)](https://github.com/code2ahm?tab=repositories)
+
+[X / @ahm4sure](https://x.com/ahm4sure) &nbsp; · &nbsp; [Instagram](https://instagram.com/failed.ahm) &nbsp; · &nbsp; [More links](https://linktr.ee/ahm.fr)
 
 </div>
 
@@ -23,59 +25,71 @@ I like working across the stack: designing the interface, building the backend, 
 
 ## 02 / Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/code2ahm/atlascoup"><img src="./assets/atlas.svg" width="100%" alt="Atlas Coup: productivity"></a>
-<p>Personal productivity platform for habits, tasks, goals, journaling and analytics. Real-time Firestore sync with Firebase Authentication.</p>
-<a href="https://github.com/code2ahm/atlascoup"><b>Source ↗</b></a> &nbsp;·&nbsp; <a href="https://atlscoup.web.app">Live app ↗</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/code2ahm/crawlscope"><img src="./assets/crawl.svg" width="100%" alt="CrawlScope: website audits"></a>
-<p>Website auditor covering performance, SEO, accessibility, Core Web Vitals and technical health, with prioritized fixes and exportable reports.</p>
-<a href="https://github.com/code2ahm/crawlscope"><b>Source ↗</b></a> &nbsp;·&nbsp; <a href="https://crawlscope.vercel.app">Live app ↗</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/code2ahm/strokeit"><img src="./assets/stroke.svg" width="100%" alt="Stroke It: typing and audio"></a>
-<p>Typing test built around sound. Real keystroke samples, error effects, WPM and accuracy tracking, with optional leaderboard storage.</p>
-<a href="https://github.com/code2ahm/strokeit"><b>Source ↗</b></a> &nbsp;·&nbsp; <a href="https://strokeit.vercel.app">Live app ↗</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://devahmar.vercel.app/work/ase-kashmir"><img src="./assets/ase.svg" width="100%" alt="ASE Kashmir: education platform"></a>
-<p>Accessible educational platform for students and educators in Kashmir, designed with low-bandwidth access in mind.</p>
-<a href="https://devahmar.vercel.app/work/ase-kashmir"><b>Case study ↗</b></a> &nbsp;·&nbsp; <a href="https://ase-kashmir.web.app">Live site ↗</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/code2ahm/assister"><img src="./assets/assister.svg" width="100%" alt="Assister: Discord automation"></a>
-<p>Earlier open-source Discord bot featuring moderation, automod, logging, role management and server utilities. Source remains available.</p>
-<a href="https://github.com/code2ahm/assister"><b>Source ↗</b></a> &nbsp;·&nbsp; <a href="https://devahmar.vercel.app/work/assister-bot">Case study ↗</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://devahmar.vercel.app/"><img src="./assets/folio.svg" width="100%" alt="Portfolio: interactive 3D web experience"></a>
-<p>My interactive portfolio with a 3D badge, motion-driven sections and responsive design.</p>
-<a href="https://devahmar.vercel.app/"><b>Current portfolio ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/code2ahm/myfolio">Original source ↗</a>
-</td>
-</tr>
-</table>
+Three projects I enjoyed building, from personal productivity to developer tooling and education.
+
+<a href="https://devahmar.vercel.app/work/atlas-coup"><img src="./assets/atlas-feature.svg" width="100%" alt="01 / Atlas Coup · Personal productivity platform"></a>
+
+**A personal productivity workspace that keeps the entire day in one place.** Track habits, plan tasks and goals, journal, run a focus timer and explore your progress from a single dashboard.
+
+- **Data:** Firebase Authentication and real-time Firestore sync, with Zustand stores separated by feature.
+- **Analytics:** Habit streaks, consistency scores and trends account for when each habit was created.
+- **Engineering:** Elapsed-time calculations keep focus sessions accurate when browser tabs are inactive.
+
+![React](./assets/tech/react.svg) ![JavaScript](./assets/tech/javascript.svg) ![Vite](./assets/tech/vite.svg) ![Firebase](./assets/tech/firebase.svg) ![Zustand](./assets/tech/zustand.svg) ![Tailwind CSS](./assets/tech/tailwindcss.svg) ![Framer Motion](./assets/tech/framer.svg)
+
+[![Visit Atlas Coup](./assets/buttons/live.svg)](https://atlscoup.web.app) &nbsp; [![Atlas Coup on GitHub](./assets/buttons/github.svg)](https://github.com/code2ahm/atlascoup) &nbsp; [![Atlas Coup case study](./assets/buttons/case.svg)](https://devahmar.vercel.app/work/atlas-coup)
+
+---
+
+<a href="https://devahmar.vercel.app/work/crawlscope"><img src="./assets/crawl-feature.svg" width="100%" alt="02 / CrawlScope · Website auditing"></a>
+
+**A website auditor built for the moment before shipping.** Paste a URL and get a report on performance, accessibility, SEO and technical health, with concrete fixes rather than just a score.
+
+- **Pipeline:** A Next.js API route coordinates Chromium, Lighthouse and HTML inspection through separate scanner and analyzer modules.
+- **Reliability:** Partial scans and challenge pages are handled explicitly. Missing measurements stay distinct from measured zeroes.
+- **Reporting:** The same audit result powers the dashboard and Markdown, HTML, JSON and print-ready PDF exports.
+
+![Next.js](./assets/tech/nextdotjs.svg) ![TypeScript](./assets/tech/typescript.svg) ![Puppeteer](./assets/tech/puppeteer.svg) ![Lighthouse](./assets/tech/lighthouse.svg) ![Cheerio](./assets/tech/cheerio.svg) ![Tailwind CSS](./assets/tech/tailwindcss.svg)
+
+[![Visit CrawlScope](./assets/buttons/live.svg)](https://crawlscope.vercel.app) &nbsp; [![CrawlScope on GitHub](./assets/buttons/github.svg)](https://github.com/code2ahm/crawlscope) &nbsp; [![CrawlScope case study](./assets/buttons/case.svg)](https://devahmar.vercel.app/work/crawlscope)
+
+---
+
+<a href="https://devahmar.vercel.app/work/ase-kashmir"><img src="./assets/ase-feature.svg" width="100%" alt="03 / ASE Kashmir · School management system"></a>
+
+**A school management platform for Aadil Sir's Endeavours in Kashmir.** Staff manage student records, marks and fees; students use a separate portal to access their results, fee information and study materials.
+
+- **My role:** Backend development, Firebase integration and access control.
+- **Data model:** Student account identity connects results and fee records instead of relying on names.
+- **Access:** Separate staff operations and student views, with Firebase Authentication and Firestore-backed records.
+
+![React](./assets/tech/react.svg) ![JavaScript](./assets/tech/javascript.svg) ![Firebase](./assets/tech/firebase.svg)
+
+[![Visit ASE Kashmir](./assets/buttons/live.svg)](https://ase-kashmir.web.app) &nbsp; [![ASE Kashmir case study](./assets/buttons/case.svg)](https://devahmar.vercel.app/work/ase-kashmir)
 
 <div align="right">
 
-[Explore all projects ↗](https://devahmar.vercel.app/work) &nbsp; · &nbsp; [Repositories ↗](https://github.com/code2ahm?tab=repositories)
+[More projects ↗](https://devahmar.vercel.app/work) &nbsp; · &nbsp; [All repositories ↗](https://github.com/code2ahm?tab=repositories)
 
 </div>
 
 ## 03 / Toolkit
 
-<img src="./assets/stack.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python. Interfaces: React, Next.js, Tailwind CSS, Three.js. Server and data: Node.js, Firebase, Firestore, MongoDB, Redis, Turso and Drizzle. Tooling: Git, Linux, Vite, Vercel and Lighthouse.">
+**Languages**
 
-**Languages:** TypeScript, JavaScript, Python  
-**Frontend:** React, Next.js, Tailwind CSS, Three.js  
-**Backend & data:** Node.js, Firebase, Firestore, MongoDB, Redis, Turso, Drizzle  
-**Tooling:** Git, Linux, Vite, Vercel, Lighthouse
+![TypeScript](./assets/tech/typescript.svg) ![JavaScript](./assets/tech/javascript.svg) ![Python](./assets/tech/python.svg)
+
+**Interfaces**
+
+![React](./assets/tech/react.svg) ![Next.js](./assets/tech/nextdotjs.svg) ![Tailwind CSS](./assets/tech/tailwindcss.svg) ![Three.js](./assets/tech/threedotjs.svg) ![Framer Motion](./assets/tech/framer.svg) ![Zustand](./assets/tech/zustand.svg)
+
+**Server & data**
+
+![Node.js](./assets/tech/nodedotjs.svg) ![Firebase](./assets/tech/firebase.svg) ![MongoDB](./assets/tech/mongodb.svg) ![Redis](./assets/tech/redis.svg) ![Turso](./assets/tech/turso.svg) ![Drizzle](./assets/tech/drizzle.svg)
+
+**Tooling & infrastructure**
+
+![Git](./assets/tech/git.svg) ![Linux](./assets/tech/linux.svg) ![Vite](./assets/tech/vite.svg) ![Vercel](./assets/tech/vercel.svg) ![Lighthouse](./assets/tech/lighthouse.svg) ![Puppeteer](./assets/tech/puppeteer.svg)
 
 <details>
 <summary><b>What I like working on</b></summary>
